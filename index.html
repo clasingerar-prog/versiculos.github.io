@@ -49,7 +49,6 @@
     }
   </script>
 
-  <!-- Custom CSS block for detailed aesthetics -->
   <style>
     body {
       background-color: #FDFBF7;
@@ -58,13 +57,11 @@
         radial-gradient(at 100% 100%, rgba(220, 238, 225, 0.3) 0px, transparent 50%);
     }
     
-    /* Elegant smooth active state shadows */
     .premium-card {
       box-shadow: 0 10px 40px -10px rgba(120, 110, 95, 0.12), 
                   0 1px 3px rgba(0, 0, 0, 0.02);
     }
     
-    /* Custom scrollbars for category bar */
     .hide-scrollbar::-webkit-scrollbar {
       display: none;
     }
@@ -76,13 +73,12 @@
 </head>
 <body class="flex flex-col min-h-screen text-stone-800 font-sans antialiased overflow-x-hidden selection:bg-amber-100 selection:text-amber-900">
 
-  <!-- Main Container -->
   <div class="flex-1 flex flex-col justify-between p-4 md:p-6 w-full max-w-lg mx-auto">
     
-    <!-- Header -->
+    <!-- Cabecera -->
     <header class="text-center pt-4 md:pt-8 animate-slide-up">
       <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 border border-amber-100/60 text-amber-800 text-xs font-semibold tracking-wide uppercase mb-3">
-        <svg class="w-3 H-3 text-amber-600 animate-pulse-soft" fill="currentColor" viewBox="0 0 24 24">
+        <svg class="w-3 h-3 text-amber-600 animate-pulse-soft" fill="currentColor" viewBox="0 0 24 24">
           <path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
         </svg>
         Mensaje del Cielo
@@ -91,18 +87,16 @@
       <p class="text-xs text-stone-500 mt-1">Escanear para fe, paz y aliento diario</p>
     </header>
 
-    <!-- Content / Biblical Card -->
+    <!-- Versículo -->
     <main class="flex-1 flex items-center justify-center py-8">
       <div id="verse-card" class="w-full premium-card bg-white border border-stone-200/50 rounded-3xl p-6 md:p-8 relative overflow-hidden transition-all duration-500 hover:scale-[1.01] hover:shadow-xl opacity-0 flex flex-col justify-between min-h-[320px] md:min-h-[340px]">
         
-        <!-- Decorative Background Symbol -->
         <div class="absolute -top-10 -right-10 text-stone-50/70 pointer-events-none select-none">
           <svg class="w-32 h-32" fill="none" stroke="currentColor" stroke-width="1" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
           </svg>
         </div>
 
-        <!-- Upper Row (Icon & Category tag) -->
         <div class="flex items-center justify-between pointer-events-none relative z-10">
           <span class="text-emerald-700">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
@@ -114,7 +108,6 @@
           </span>
         </div>
 
-        <!-- Main Quote Text -->
         <div class="my-6 relative z-10">
           <p class="text-amber-700/40 text-4xl font-serif leading-none absolute -top-5 -left-1 pointer-events-none">“</p>
           <blockquote id="verse-text" class="text-lg md:text-xl font-serif text-stone-900 leading-relaxed font-medium italic relative z-10 px-1 pt-2">
@@ -122,7 +115,6 @@
           </blockquote>
         </div>
 
-        <!-- Citation & Bottom Interaction Button -->
         <div class="flex items-end justify-between border-t border-stone-100 pt-4 mt-2 relative z-10">
           <div class="flex flex-col">
             <span class="text-[10px] text-stone-400 font-semibold tracking-wider uppercase">Cita Bíblica</span>
@@ -131,7 +123,6 @@
             </cite>
           </div>
           
-          <!-- Quick Share / Copy Actions -->
           <div class="flex items-center gap-1.5">
             <button onclick="copiarVersiculo()" class="p-2.5 rounded-xl text-stone-500 hover:text-stone-800 hover:bg-stone-100 transition-all active:scale-95" title="Copiar Versículo">
               <svg id="copy-icon" class="w-4.5 h-4.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -147,16 +138,12 @@
               </svg>
             </button>
           </div>
-
         </div>
-
       </div>
     </main>
 
-    <!-- Tab Filter & Controls Bar -->
+    <!-- Barra de Filtros y Acción -->
     <footer class="mt-auto space-y-4 pb-4">
-      
-      <!-- Horizontal Categories Bar -->
       <div class="space-y-1.5">
         <div class="text-[10px] uppercase tracking-wider font-bold text-stone-400 text-center">Filtrar por Necesidad</div>
         <div class="flex overflow-x-auto gap-2 py-1 px-1 hide-scrollbar justify-start md:justify-center">
@@ -184,15 +171,13 @@
         </div>
       </div>
 
-      <!-- Action Button -->
       <button onclick="obtenerVersiculoAleatorio()" class="w-full flex items-center justify-center gap-2 bg-stone-900 border border-stone-800 text-stone-50 hover:bg-stone-800 hover:text-white py-3.5 px-6 rounded-2xl font-bold tracking-normal transition-all duration-300 shadow-md hover:shadow-lg active:scale-[0.98]">
-        <svg class="w-4 h-4 text-amber-200 mr-1 translate-y-[-0.5px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <svg class="w-4 h-4 text-amber-200 mr-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
         </svg>
         Recibir otra Palabra
       </button>
 
-      <!-- Signature -->
       <div class="text-center text-[10px] text-stone-400 font-medium">
         Presiona para renovar • Dios te bendiga hoy
       </div>
@@ -200,7 +185,7 @@
 
   </div>
 
-  <!-- Toast Notification -->
+  <!-- Toast Notificaciones -->
   <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-stone-900 text-stone-100 text-xs font-semibold px-4.5 py-2.5 rounded-xl shadow-xl border border-stone-800 transition-all duration-300 opacity-0 translate-y-2 pointer-events-none flex items-center gap-2">
     <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
       <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
@@ -209,7 +194,7 @@
   </div>
 
   <script>
-    // EXACTLY 100 biblical verses curated in Spanish
+    // EXACTAMENTE 120 versículos bíblicos reales en español
     const verses = [
       { id: 1, text: "Todo lo puedo en Cristo que me fortalece.", reference: "Filipenses 4:13", category: "Fortaleza" },
       { id: 2, text: "Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas.", reference: "Josué 1:9", category: "Fortaleza" },
@@ -310,7 +295,27 @@
       { id: 97, text: "Jehová cumplirá su propósito en mí; tu misericordia, oh Jehová, es para siempre; no desampares la obra de tus manos.", reference: "Salmo 138:8", category: "Propósito" },
       { id: 98, text: "Mas vosotros sois linaje escogido, real sacerdocio, nación santa, pueblo adquirido por Dios, para que anunciéis las virtudes...", reference: "1 Pedro 2:9", category: "Propósito" },
       { id: 99, text: "El corazón del hombre piensa su camino; mas Jehová endereza sus pasos.", reference: "Proverbios 16:9", category: "Propósito" },
-      { id: 100, text: "Antes, en todas estas cosas somos más que vencedores por medio de aquel que nos amó.", reference: "Romanos 8:37", category: "Amor" }
+      { id: 100, text: "Antes, en todas estas cosas somos más que vencedores por medio de aquel que nos amó.", reference: "Romanos 8:37", category: "Amor" },
+      { id: 101, text: "Pero fiel es el Señor, que os afirmará y guardará del mal.", reference: "2 Tesalonicenses 3:3", category: "Fe" },
+      { id: 102, text: "El Señor de paz os dé siempre paz en toda manera. El Señor sea con todos vosotros.", reference: "2 Tesalonicenses 3:16", category: "Paz" },
+      { id: 103, text: "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.", reference: "Juan 3:16", category: "Amor" },
+      { id: 104, text: "Clama a mí, y yo te responderé, y te enseñará cosas grandes y ocultas que tú no conoces.", reference: "Jeremías 33:3", category: "Fe" },
+      { id: 105, text: "Sean vuestras costumbres sin avaricia, contentos con lo que tenéis ahora; porque él dijo: No te dejará, ni te desamparará.", reference: "Hebreos 13:5", category: "Fortaleza" },
+      { id: 106, text: "El amor es sufrido, es benigno; el amor no tiene envidia, el amor no es jactancioso, no se envanece.", reference: "1 Corintios 13:4", category: "Amor" },
+      { id: 107, text: "Por tanto, os digo que todo lo que pidiereis orando, creed que lo recibiréis, y os vendrá.", reference: "Marcos 11:24", category: "Fe" },
+      { id: 108, text: "Mas a todos los que le recibieron, a los que creen en su nombre, les dio potestad de ser hechos hijos de Dios.", reference: "Juan 1:12", category: "Propósito" },
+      { id: 109, text: "La gracia del Señor Jesucristo, el amor de Dios, y la comunión del Espíritu Santo sean con todos vosotros.", reference: "2 Corintios 13:14", category: "Amor" },
+      { id: 110, text: "En Dios alabaré su palabra; en Dios he confiado; no temeré; ¿qué puede hacerme el hombre?", reference: "Salmo 56:4", category: "Fe" },
+      { id: 111, text: "Por la fe cayeron los muros de Jericó después de rodearlos siete días.", reference: "Hebreos 11:30", category: "Fe" },
+      { id: 112, text: "Bienaventurado el hombre que soporta la tentación; porque cuando haya resistido la prueba, recibirá la corona de vida.", reference: "Santiago 1:12", category: "Fortaleza" },
+      { id: 113, text: "Bueno es Jehová para con todos, y sus misericordias sobre todas sus obras.", reference: "Salmo 145:9", category: "Amor" },
+      { id: 114, text: "Acerquémonos, pues, confiadamente al trono de la gracia, para alcanzar misericordia y hallar gracia para el oportuno socorro.", reference: "Hebreos 4:16", category: "Esperanza" },
+      { id: 115, text: "Mirad cuál amor nos ha dado el Padre, para que seamos llamados hijos de Dios.", reference: "1 Juan 3:1", category: "Amor" },
+      { id: 116, text: "No os entristezcáis, porque el gozo de Jehová es vuestra fuerza.", reference: "Nehemías 8:10", category: "Fortaleza" },
+      { id: 117, text: "El que va de camino sembrando con llanto, con regocijo volverá trayendo sus gavillas.", reference: "Salmo 126:6", category: "Esperanza" },
+      { id: 118, text: "Encomienda al Señor tus pasos; confía en él, y él actuará.", reference: "Salmo 37:5", category: "Fe" },
+      { id: 119, text: "Mas gracias sean dadas a Dios, que nos da la victoria por medio de nuestro Señor Jesucristo.", reference: "1 Corintios 15:57", category: "Fortaleza" },
+      { id: 120, text: "Porque el Espíritu de Dios no nos hace cobardes. Al contrario, nos da poder, amor y dominio propio.", reference: "2 Timoteo 1:7", category: "Fortaleza" }
     ];
 
     let currentCategory = 'Todos';
@@ -319,7 +324,6 @@
     function establecerCategoria(category) {
       currentCategory = category;
       
-      // Update active btn style
       const btns = document.querySelectorAll('.cat-btn');
       btns.forEach(btn => {
         if (btn.innerText.includes(category) || (category === 'Todos' && btn.innerText === 'Todos')) {
@@ -334,30 +338,26 @@
 
     function obtenerVersiculoAleatorio() {
       const card = document.getElementById('verse-card');
-      card.style.animation = ''; // Clear inline onload style to allow standard classes
+      card.style.animation = ''; // Limpia estilos inline previos
       
-      // Gentle exit transition
+      // Transición de salida suave
       card.classList.remove('animate-fade-in-load', 'animate-fade-in', 'opacity-0');
       card.classList.add('scale-[0.98]', 'opacity-40');
       
       setTimeout(() => {
-        // Filter verses
         const filtered = currentCategory === 'Todos' 
           ? verses 
           : verses.filter(v => v.category === currentCategory);
         
-        // Select random index
         const randIndex = Math.floor(Math.random() * filtered.length);
         currentVerse = filtered[randIndex] || verses[0];
 
-        // Inject content
         document.getElementById('verse-text').innerText = currentVerse.text;
         document.getElementById('verse-ref').innerText = currentVerse.reference;
         
         const catBadge = document.getElementById('verse-category');
         catBadge.innerText = currentVerse.category;
         
-        // Dynamic badge color according to category type
         const colors = {
           'Fortaleza': 'bg-red-50 text-red-700 border border-red-100',
           'Esperanza': 'bg-amber-50 text-amber-700 border border-amber-100',
@@ -368,13 +368,10 @@
         };
         catBadge.className = "text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider text-[9px] " + (colors[currentVerse.category] || 'bg-stone-100 text-stone-600');
 
-        // Gentle enter transition
         card.classList.remove('scale-[0.98]', 'opacity-40');
         card.classList.add('opacity-0');
         
-        // Trigger reflow to restart animation
-        void card.offsetWidth;
-        
+        void card.offsetWidth; // Reflujo activo para reiniciar animaciones
         card.classList.add('animate-fade-in');
       }, 200);
     }
@@ -397,15 +394,6 @@
           copyIcon.classList.remove('hidden');
         }, 2000);
       });
-    }
-
-    function cambiarFondo(style) {
-      if (style === 'dark') {
-        document.body.style.backgroundColor = "#1C1917";
-        document.body.style.backgroundImage = "radial-gradient(at 0% 0%, rgba(44, 40, 35, 0.4) 0px, transparent 50%)";
-        document.body.classList.add('text-stone-300');
-        document.body.classList.remove('text-stone-800');
-      }
     }
 
     function compartirVersiculo() {
@@ -438,14 +426,12 @@
       }, 2500);
     }
 
-    // Load first verse on initial boot smoothly
+    // Carga inicial suave sin destellos
     window.onload = () => {
-      // Pick initial random verse directly to avoid flash/delay
       const filtered = verses.filter(v => currentCategory === 'Todos' || v.category === currentCategory);
       const randIndex = Math.floor(Math.random() * filtered.length);
       currentVerse = filtered[randIndex] || verses[0];
 
-      // Inject content immediately
       document.getElementById('verse-text').innerText = currentVerse.text;
       document.getElementById('verse-ref').innerText = currentVerse.reference;
       
@@ -462,7 +448,6 @@
       };
       catBadge.className = "text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider text-[9px] " + (colors[currentVerse.category] || 'bg-stone-100 text-stone-600');
 
-      // Now apply the clean fade-in animation over 1.5 seconds!
       const card = document.getElementById('verse-card');
       card.classList.remove('opacity-0');
       card.classList.add('animate-fade-in-load');
